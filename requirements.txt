@@ -1,0 +1,4 @@
+Brotli @ file:///home/builder/.termux-build/python-brotli/src
+pycryptodomex @ file:///home/builder/.termux-build/python-pycryptodomex/src
+yt-dlp @ file:///home/builder/.termux-build/python-yt-dlp/src
+yt-dlp-ejs @ file:///home/builder/.termux-build/yt-dlp-ejs/src/dist/yt_dlp_ejs-0.8.0-py3-none-any.whl#sha256=32223f05d5cd625487a8aeef3a74603817b0b158a68fb5ee824f4f7f9ebbeb5e
